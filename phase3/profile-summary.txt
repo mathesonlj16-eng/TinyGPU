@@ -1,0 +1,2 @@
+pairs 10 medians baseline ms, rowpair ms, paired % 3.251486953125 3.0684325625 -5.684129394244292
+pairs with faster kernel 10

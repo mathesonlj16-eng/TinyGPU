@@ -1,0 +1,5 @@
+Extracting ELF file    1: mmvq.cu.1.sm_75.cubin
+baseline _Z13mul_mat_vec_qIL9ggml_type14ELi1ELb0ELb0ELb0EEvPKvS2_PKi31ggml_cuda_mm_fusion_args_devicePfj5uint3jjjS7_jjjS7_jjjj
+regs/thread=52 shared_B/block=128 local_B/thread=0 active_blocks/SM_limit=16 resident_warps_limit=32/32
+rowpair _Z13q6_k_row_pairPKvPK10block_q8_1Pfj
+regs/thread=46 shared_B/block=0 local_B/thread=0 active_blocks/SM_limit=16 resident_warps_limit=32/32

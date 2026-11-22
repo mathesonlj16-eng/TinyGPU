@@ -1,0 +1,20 @@
+phase2/logits.cpp: In function ‘int main(int, char**)’:
+phase2/logits.cpp:24:50: warning: ‘llama_batch llama_batch_get_one(llama_token*, int32_t)’ is deprecated: use llama_batch_ext_init and llama_batch_ext_add_token instead [-Wdeprecated-declarations]
+   24 |         if (llama_decode(ctx, llama_batch_get_one(&token, 1))) return 4;
+      |                               ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+In file included from phase2/logits.cpp:1:
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:960:45: note: declared here
+  960 |     DEPRECATED(LLAMA_API struct llama_batch llama_batch_get_one(
+      |                                             ^~~~~~~~~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:30:36: note: in definition of macro ‘DEPRECATED’
+   30 | #    define DEPRECATED(func, hint) func __attribute__((deprecated(hint)))
+      |                                    ^~~~
+phase2/logits.cpp:24:25: warning: ‘int32_t llama_decode(llama_context*, llama_batch)’ is deprecated: use llama_process with LLAMA_PROCESS_TYPE_DECODE instead [-Wdeprecated-declarations]
+   24 |         if (llama_decode(ctx, llama_batch_get_one(&token, 1))) return 4;
+      |             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:1005:34: note: declared here
+ 1005 |     DEPRECATED(LLAMA_API int32_t llama_decode(
+      |                                  ^~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:30:36: note: in definition of macro ‘DEPRECATED’
+   30 | #    define DEPRECATED(func, hint) func __attribute__((deprecated(hint)))
+      |                                    ^~~~

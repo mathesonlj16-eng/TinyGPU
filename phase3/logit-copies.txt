@@ -1,0 +1,1 @@
+D2H bytes, copies, total ms, mean ms (993280, 65, 9.822653, 0.15111773846153845)

@@ -1,0 +1,1 @@
+Decision rule set before collecting timing pairs: accept only with passing logits and guarded-boundary checks, at least a 2% median paired TG64 gain, and a positive lower bound of the paired median sign interval. Report both AB and BA subsets, PP256, peak device memory and all individual measurements. Treat the process pair as the independent unit. Profile latency is diagnostic.
