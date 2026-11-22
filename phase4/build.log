@@ -1,0 +1,54 @@
+models/Qwen3.5-2B-Q4_K_M.gguf: OK
+/home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libggml-cuda.so.1: OK
+phase4/generate.cpp: In function ‘void generate(llama_model*, bool, const std::string&, const std::string&, int, bool)’:
+phase4/generate.cpp:48:46: warning: ‘llama_batch llama_batch_get_one(llama_token*, int32_t)’ is deprecated: use llama_batch_ext_init and llama_batch_ext_add_token instead [-Wdeprecated-declarations]
+   48 |         auto batch=i==0 ? llama_batch_get_one(input.data(),n) : llama_batch_get_one(&token,1);
+      |                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+In file included from phase4/generate.cpp:1:
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:960:45: note: declared here
+  960 |     DEPRECATED(LLAMA_API struct llama_batch llama_batch_get_one(
+      |                                             ^~~~~~~~~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:30:36: note: in definition of macro ‘DEPRECATED’
+   30 | #    define DEPRECATED(func, hint) func __attribute__((deprecated(hint)))
+      |                                    ^~~~
+phase4/generate.cpp:48:84: warning: ‘llama_batch llama_batch_get_one(llama_token*, int32_t)’ is deprecated: use llama_batch_ext_init and llama_batch_ext_add_token instead [-Wdeprecated-declarations]
+   48 |         auto batch=i==0 ? llama_batch_get_one(input.data(),n) : llama_batch_get_one(&token,1);
+      |                                                                 ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:960:45: note: declared here
+  960 |     DEPRECATED(LLAMA_API struct llama_batch llama_batch_get_one(
+      |                                             ^~~~~~~~~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:30:36: note: in definition of macro ‘DEPRECATED’
+   30 | #    define DEPRECATED(func, hint) func __attribute__((deprecated(hint)))
+      |                                    ^~~~
+phase4/generate.cpp:49:24: warning: ‘int32_t llama_decode(llama_context*, llama_batch)’ is deprecated: use llama_process with LLAMA_PROCESS_TYPE_DECODE instead [-Wdeprecated-declarations]
+   49 |         if(llama_decode(ctx,batch)) throw std::runtime_error("decode");
+      |            ~~~~~~~~~~~~^~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:1005:34: note: declared here
+ 1005 |     DEPRECATED(LLAMA_API int32_t llama_decode(
+      |                                  ^~~~~~~~~~~~
+/home/mathej/.cache/tinygpu/llama.cpp/include/llama.h:30:36: note: in definition of macro ‘DEPRECATED’
+   30 | #    define DEPRECATED(func, hint) func __attribute__((deprecated(hint)))
+      |                                    ^~~~
+	linux-vdso.so.1 (0x000073b1586b7000)
+	libllama.so.1 => /home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libllama.so.1 (0x000073b158000000)
+	libggml.so.1 => /home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libggml.so.1 (0x000073b158690000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x000073b157c00000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000073b158659000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x000073b157800000)
+	libggml-base.so.1 => /home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libggml-base.so.1 (0x000073b158574000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x000073b157eda000)
+	/lib64/ld-linux-x86-64.so.2 (0x000073b1586b9000)
+	libggml-cpu.so.1 => /home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libggml-cpu.so.1 (0x000073b157a23000)
+	libggml-cuda.so.1 => /home/mathej/.cache/tinygpu/llama.cpp/build132/bin/libggml-cuda.so.1 (0x000073b152e00000)
+	libgomp.so.1 => /usr/lib/x86_64-linux-gnu/libgomp.so.1 (0x000073b158515000)
+	libcudart.so.13 => /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so.13 (0x000073b152a00000)
+	libcublas.so.13 => /usr/local/cuda/targets/x86_64-linux/lib/libcublas.so.13 (0x000073b14f400000)
+	libcublasLt.so.13 => /usr/local/cuda/targets/x86_64-linux/lib/libcublasLt.so.13 (0x000073b12ae00000)
+	libcuda.so.1 => /usr/lib/wsl/lib/libcuda.so.1 (0x000073b12aa00000)
+	libdl.so.2 => /usr/lib/x86_64-linux-gnu/libdl.so.2 (0x000073b15850e000)
+	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x000073b158507000)
+	librt.so.1 => /usr/lib/x86_64-linux-gnu/librt.so.1 (0x000073b158502000)
+64394efc4595cb77340fd8ba1f28b03743f7149dace1a94c5a60f7229ff019da  /home/mathej/.cache/tinygpu/phase4/generate
+1
+name, compute_cap, driver_version, power.limit [W]
+NVIDIA GeForce GTX 1650, 7.5, 592.00, [N/A]

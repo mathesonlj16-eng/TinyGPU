@@ -1,0 +1,25 @@
+Token IDs identical for every process and profile; {'story-32': 32, 'science-32': 32, 'story-160': 160, 'science-160': 160}
+story-32
+cpu {'tps': 54.6547, 'ms_per_token': 18.2967, 'ttft_ms': 187.3545, 'itl_ms': 12.8326, 'itl_p95_ms': 12.1749, 'peak_MiB': 1443.0}
+gpu {'tps': 55.8778, 'ms_per_token': 17.8962, 'ttft_ms': 183.677, 'itl_ms': 12.5497, 'itl_p95_ms': 11.8934, 'peak_MiB': 1565.0}
+median paired %, 97.85% sign interval, GPU wins 2.4252419956990234 -0.7430760802431435 3.5988559132642317 7
+median % CPU-first / GPU-first 2.4719701387264204 1.2586876622132426
+post-sync sampling wall / thread ms [('cpu', 0.3629322580645161, 0.36096977419354837), ('gpu', 0.015881225806451613, 0.013886677419354839)]
+science-32
+cpu {'tps': 71.1679, 'ms_per_token': 14.0513, 'ttft_ms': 74.756, 'itl_ms': 12.0951, 'itl_p95_ms': 12.1912, 'peak_MiB': 1443.0}
+gpu {'tps': 72.7395, 'ms_per_token': 13.7477, 'ttft_ms': 72.7262, 'itl_ms': 11.8405, 'itl_p95_ms': 11.9159, 'peak_MiB': 1565.0}
+median paired %, 97.85% sign interval, GPU wins 2.3010426801349015 0.6921031280987977 3.432449755070266 9
+median % CPU-first / GPU-first 2.855249477280264 1.6158729224086565
+post-sync sampling wall / thread ms [('cpu', 0.4593116129032258, 0.4564057419354839), ('gpu', 0.011912258064516129, 0.010349322580645162)]
+story-160
+cpu {'tps': 81.2433, 'ms_per_token': 12.3087, 'ttft_ms': 72.947, 'itl_ms': 11.9272, 'itl_p95_ms': 12.0993, 'peak_MiB': 1443.0}
+gpu {'tps': 82.6297, 'ms_per_token': 12.1022, 'ttft_ms': 72.9679, 'itl_ms': 11.7195, 'itl_p95_ms': 11.902, 'peak_MiB': 1565.0}
+median paired %, 97.85% sign interval, GPU wins 1.9626178524526416 0.9790238601659285 2.259936550514552 10
+median % CPU-first / GPU-first 2.144526250887302 1.3153613757843408
+post-sync sampling wall / thread ms [('cpu', 0.34266833962264154, 0.3409030943396226), ('gpu', 0.010889528301886792, 0.009330830188679246)]
+science-160
+cpu {'tps': 81.1888, 'ms_per_token': 12.317, 'ttft_ms': 72.5653, 'itl_ms': 11.9372, 'itl_p95_ms': 12.1184, 'peak_MiB': 1443.0}
+gpu {'tps': 82.6692, 'ms_per_token': 12.0964, 'ttft_ms': 72.3435, 'itl_ms': 11.7187, 'itl_p95_ms': 11.8551, 'peak_MiB': 1565.0}
+median paired %, 97.85% sign interval, GPU wins 1.8624198231349531 1.1796644395563716 3.098717395934525 10
+median % CPU-first / GPU-first 1.8806875631951492 1.768507789365259
+post-sync sampling wall / thread ms [('cpu', 0.3632747672955975, 0.36135211949685536), ('gpu', 0.01267017610062893, 0.01102540251572327)]

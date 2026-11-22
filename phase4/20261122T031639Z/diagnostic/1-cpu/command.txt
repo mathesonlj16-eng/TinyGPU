@@ -1,0 +1,1 @@
+env LD_LIBRARY_PATH=/home/mathej/.cache/tinygpu/llama.cpp/build132/bin taskset -c 0,2,4,6,8,10,12,14 /home/mathej/.cache/tinygpu/phase4/generate /mnt/c/Users/mathe/Documents/Codex/2026-11-21/project-tinygpu-phase-1-build-the/outputs/tinygpu/models/Qwen3.5-2B-Q4_K_M.gguf cpu sync

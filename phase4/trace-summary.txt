@@ -1,0 +1,10 @@
+Processing 313403 events: 
+Processing 314256 events: 
+1-cpu story-32 kernel_ms 405.779 argmax [] copies [('D2H', 32, 993280, 4.837)] sync [('cudaStreamSynchronize_v3020', 640, 306.47)]
+1-cpu science-32 kernel_ms 404.821 argmax [] copies [('D2H', 32, 993280, 4.857)] sync [('cudaStreamSynchronize_v3020', 640, 364.23)]
+1-cpu story-160 kernel_ms 1797.705 argmax [] copies [('D2H', 160, 993280, 24.289)] sync [('cudaStreamSynchronize_v3020', 3200, 1666.33)]
+1-cpu science-160 kernel_ms 1797.288 argmax [] copies [('D2H', 160, 993280, 24.204)] sync [('cudaStreamSynchronize_v3020', 3200, 1654.73)]
+1-gpu story-32 kernel_ms 409.179 argmax [(32, 2.3878)] copies [('D2H', 32, 4, 0.058), ('D2H', 32, 993280, 4.841)] sync [('cudaStreamSynchronize_v3020', 608, 311.68)]
+1-gpu science-32 kernel_ms 408.614 argmax [(32, 2.3921)] copies [('D2H', 32, 4, 0.055), ('D2H', 32, 993280, 4.84)] sync [('cudaStreamSynchronize_v3020', 608, 361.49)]
+1-gpu story-160 kernel_ms 1811.661 argmax [(160, 11.9346)] copies [('D2H', 160, 4, 0.286), ('D2H', 160, 993280, 24.196)] sync [('cudaStreamSynchronize_v3020', 3040, 1707.09)]
+1-gpu science-160 kernel_ms 1811.712 argmax [(160, 11.9282)] copies [('D2H', 160, 4, 0.282), ('D2H', 160, 993280, 24.235)] sync [('cudaStreamSynchronize_v3020', 3040, 1616.37)]
