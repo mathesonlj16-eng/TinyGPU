@@ -1,0 +1,9 @@
+Processing 58703 events: 
+Processing 58703 events: 
+Processing 58702 events: 
+1-baseline steady mean / median ms 3.292893625 3.293196 registers/thread, static/dynamic shared bytes (52, 128, 0)
+1-four steady mean / median ms 3.461952578125 3.4592644999999997 registers/thread, static/dynamic shared bytes (50, 384, 0)
+2-baseline steady mean / median ms 3.292012921875 3.29125 registers/thread, static/dynamic shared bytes (52, 128, 0)
+2-four steady mean / median ms 3.663301140625 3.6877445 registers/thread, static/dynamic shared bytes (50, 384, 0)
+3-baseline steady mean / median ms 3.3996578125 3.4122575 registers/thread, static/dynamic shared bytes (52, 128, 0)
+3-four steady mean / median ms 3.589232484375 3.5855069999999998 registers/thread, static/dynamic shared bytes (50, 384, 0)

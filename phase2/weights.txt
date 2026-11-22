@@ -1,0 +1,2 @@
+output.weight index -1
+token_embd.weight q6_K 2048 x 248320
