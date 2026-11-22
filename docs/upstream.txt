@@ -1,0 +1,9 @@
+commit b052049276778d47eb216739c9e1537d764c5585
+Author:     Alexey Kopytko <alexey@kopytko.com>
+AuthorDate: Sun Nov 22 10:11:39 2026 +0900
+Commit:     GitHub <noreply@github.com>
+CommitDate: Sun Nov 22 10:11:39 2026 +0900
+
+    vulkan : fix memset for unaligned ranges for non-UMA devices (#32725)
+    
+    See https://github.com/ggml-org/llama.cpp/pull/32574

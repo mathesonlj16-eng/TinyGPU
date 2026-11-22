@@ -1,0 +1,7 @@
+
+TotalPhysicalMemory Model
+------------------- -----
+        16541487104 ROG Zephyrus G14 GA401QH_GA401QH
+
+Power Scheme GUID: 27fa6203-3987-4dcc-918d-748559d549ec  (Performance)
+1

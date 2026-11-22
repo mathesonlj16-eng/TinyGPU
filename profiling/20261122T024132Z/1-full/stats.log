@@ -1,0 +1,9 @@
+Generating SQLite file trace.sqlite from trace.nsys-rep
+Processing [trace.sqlite] with [/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_gpu_kern_sum.py](base) to [summary_cuda_gpu_kern_sum_base.csv]... PROCESSED
+
+Processing [trace.sqlite] with [/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_gpu_mem_time_sum.py] to [summary_cuda_gpu_mem_time_sum.csv]... PROCESSED
+
+Processing [trace.sqlite] with [/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_api_sum.py] to [summary_cuda_api_sum.csv]... PROCESSED
+
+Processing [trace.sqlite] with [/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [detailed_cuda_gpu_kern_sum.csv]... PROCESSED
+

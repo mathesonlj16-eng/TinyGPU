@@ -1,0 +1,4 @@
+gridX,gridY,gridZ,blockX,blockY,blockZ,launches,mean_ms,total_ms
+248320,1,1,32,2,1,65,3.3108,215.2
+2048,1,1,32,2,1,780,0.0782,60.97
+512,1,1,32,2,1,260,0.0093,2.42

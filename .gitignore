@@ -1,0 +1,5 @@
+models/*.gguf
+vendor/
+build/
+__pycache__/
+models/*.part
