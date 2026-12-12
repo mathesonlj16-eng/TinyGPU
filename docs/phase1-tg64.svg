@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" role="img" aria-labelledby="t d">
+<title id="t">Phase 1 generation throughput on a GTX 1650</title>
+<desc id="d">Median TG64 tokens per second over three fresh processes: CPU only 21.97, partial GPU offload 37.87, full GPU offload 85.28.</desc>
+<style>.p{fill:#191919}.s{fill:#666666}.g{stroke:#e0e0e0}.b{fill:#257de0}text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}@media (prefers-color-scheme:dark){.p{fill:#efefef}.s{fill:#9c9c9c}.g{stroke:#3a3a3a}.b{fill:#338ced}}</style>
+<text class="p" x="16" y="26" font-size="16" font-weight="600">Text generation speed, Qwen3.5-2B on a 4 GiB GTX 1650</text>
+<text class="s" x="16" y="44" font-size="12">Median tokens/s, synthetic 64-token generation (TG64), 3 fresh processes per placement</text>
+<line class="g" x1="250.0" y1="52" x2="250.0" y2="188" stroke-width="1"/>
+<text class="s" x="250.0" y="204" font-size="11" text-anchor="middle">0</text>
+<line class="g" x1="328.0" y1="52" x2="328.0" y2="188" stroke-width="1"/>
+<text class="s" x="328.0" y="204" font-size="11" text-anchor="middle">20</text>
+<line class="g" x1="406.0" y1="52" x2="406.0" y2="188" stroke-width="1"/>
+<text class="s" x="406.0" y="204" font-size="11" text-anchor="middle">40</text>
+<line class="g" x1="484.0" y1="52" x2="484.0" y2="188" stroke-width="1"/>
+<text class="s" x="484.0" y="204" font-size="11" text-anchor="middle">60</text>
+<line class="g" x1="562.0" y1="52" x2="562.0" y2="188" stroke-width="1"/>
+<text class="s" x="562.0" y="204" font-size="11" text-anchor="middle">80</text>
+<line class="g" x1="640.0" y1="52" x2="640.0" y2="188" stroke-width="1"/>
+<text class="s" x="640.0" y="204" font-size="11" text-anchor="middle">100</text>
+<path class="b" d="M250,56 H331.683 Q335.683,56 335.683,60 V80 Q335.683,84 331.683,84 H250 Z"/>
+<text class="p" x="240" y="74.0" font-size="13" text-anchor="end">CPU only (0 of 25 layers)</text>
+<text class="p" x="343.683" y="74.0" font-size="13" font-weight="600">21.97</text>
+<path class="b" d="M250,106 H393.693 Q397.693,106 397.693,110 V130 Q397.693,134 393.693,134 H250 Z"/>
+<text class="p" x="240" y="124.0" font-size="13" text-anchor="end">Partial GPU (12 of 25 layers)</text>
+<text class="p" x="405.693" y="124.0" font-size="13" font-weight="600">37.87</text>
+<path class="b" d="M250,156 H578.592 Q582.592,156 582.592,160 V180 Q582.592,184 578.592,184 H250 Z"/>
+<text class="p" x="240" y="174.0" font-size="13" text-anchor="end">Full GPU (25 of 25 layers)</text>
+<text class="p" x="590.592" y="174.0" font-size="13" font-weight="600">85.28</text>
+<text class="s" x="445.0" y="222" font-size="11" text-anchor="middle">tokens per second</text>
+</svg>
